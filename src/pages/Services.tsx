@@ -74,7 +74,7 @@ const Services = () => {
     <Layout>
       <div className="min-h-screen py-12">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-r from-primary to-primary-light">
+        <section className="py-20 bg-primary">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div className="animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-heading font-bold text-white mb-6">
@@ -101,7 +101,7 @@ const Services = () => {
 
             <div className="space-y-12">
               {mainServices.map((service, index) => (
-                <Card key={index} className="card-gradient border-0 shadow-elegant hover:shadow-premium transition-all duration-300 animate-scale-in" style={{animationDelay: `${index * 0.2}s`}}>
+                <Card key={index} className="bg-card border-0 shadow-md hover:shadow-lg transition-transform duration-200">
                   <CardContent className="p-8 md:p-12">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                       <div>
@@ -116,8 +116,10 @@ const Services = () => {
                         <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                           {service.description}
                         </p>
-                        <Button className="bg-gradient-accent text-white hover:opacity-90">
-                          Learn More
+                        <Button className="bg-gradient-accent text-white hover:opacity-90" >
+                          <a href="/contact">
+                            Learn More
+                          </a>
                           <ArrowRight className="ml-2 w-4 h-4" />
                         </Button>
                       </div>
@@ -154,7 +156,7 @@ const Services = () => {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {additionalServices.map((service, index) => (
-                <Card key={index} className="card-gradient border-0 shadow-elegant hover:shadow-premium transition-all duration-300 animate-scale-in" style={{animationDelay: `${index * 0.1}s`}}>
+                <Card key={index} className="bg-card border-0 shadow-md hover:shadow-lg transition-transform duration-200">
                   <CardHeader className="text-center">
                     <div className="w-16 h-16 bg-gradient-accent rounded-lg flex items-center justify-center mx-auto mb-4">
                       <service.icon className="w-8 h-8 text-white" />
@@ -193,7 +195,7 @@ const Services = () => {
                 { step: "03", title: "Prototype", desc: "Testing and refining the design" },
                 { step: "04", title: "Production", desc: "Manufacturing and quality delivery" }
               ].map((item, index) => (
-                <div key={index} className="text-center animate-fade-in" style={{animationDelay: `${index * 0.15}s`}}>
+                <div key={index} className="text-center">
                   <div className="w-16 h-16 bg-gradient-accent rounded-full flex items-center justify-center mx-auto mb-6 text-white font-bold text-lg">
                     {item.step}
                   </div>
@@ -210,7 +212,7 @@ const Services = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-primary to-primary-light">
+        <section className="py-20 bg-primary">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div className="animate-fade-in">
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-6">
@@ -229,7 +231,7 @@ const Services = () => {
                 <Button 
                   variant="outline" 
                   size="lg"
-                  className="border-white/30 text-white hover:bg-white/10 font-semibold px-8 py-4 h-auto"
+                  className="border-white/30 text-black hover:bg-white/10 font-semibold px-8 py-4 h-auto"
                 >
                   View Portfolio
                 </Button>

@@ -270,7 +270,7 @@ const Contact = () => {
                 <Button 
                   variant="outline" 
                   size="lg"
-                  className="border-white/30 text-white hover:bg-white/10 font-semibold px-8 py-4 h-auto"
+                  className="border-white/30 text-black hover:bg-white/10 font-semibold px-8 py-4 h-auto"
                 >
                   View Our Work
                   <ArrowRight className="ml-2 w-5 h-5" />

@@ -52,7 +52,7 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
-              <Card key={index} className="card-gradient border-0 shadow-elegant hover:shadow-premium transition-all duration-300 animate-scale-in" style={{animationDelay: `${index * 0.1}s`}}>
+              <Card key={index} className="bg-card border-0 shadow-md hover:shadow-lg transition-transform duration-200">
                 <CardContent className="p-8">
                   <div className="w-12 h-12 bg-gradient-accent rounded-lg flex items-center justify-center mb-6">
                     <service.icon className="w-6 h-6 text-white" />
@@ -119,7 +119,7 @@ const Home = () => {
               { number: "10k+", label: "Projects Delivered" },
               { number: "99%", label: "Satisfaction Rate" }
             ].map((stat, index) => (
-              <div key={index} className="animate-fade-in" style={{animationDelay: `${index * 0.1}s`}}>
+              <div key={index} className="animate-fade-in">
                 <div className="text-3xl md:text-4xl font-bold mb-2 text-accent-light">
                   {stat.number}
                 </div>
@@ -133,7 +133,7 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-primary to-primary-light">
+      <section className="py-20 bg-primary">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="animate-fade-in">
             <Star className="w-12 h-12 text-accent-light mx-auto mb-6" />
@@ -153,7 +153,7 @@ const Home = () => {
               <Button 
                 variant="outline" 
                 size="lg"
-                className="border-white/30 text-white hover:bg-white/10 font-semibold px-8 py-4 h-auto"
+                className="border-white/30 text-black hover:bg-white/10 font-semibold px-8 py-4 h-auto"
               >
                 View Portfolio
               </Button>

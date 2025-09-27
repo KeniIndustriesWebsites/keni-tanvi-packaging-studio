@@ -34,14 +34,6 @@ const About = () => {
     }
   ];
 
-  const milestones = [
-    { year: "2008", title: "Company Founded", desc: "Started with a vision to revolutionize packaging solutions" },
-    { year: "2012", title: "ISO Certification", desc: "Achieved ISO 9001:2015 quality management certification" },
-    { year: "2016", title: "Expansion", desc: "Expanded operations to serve pan-India markets" },
-    { year: "2020", title: "Sustainable Initiative", desc: "Launched eco-friendly packaging solutions line" },
-    { year: "2024", title: "Innovation Hub", desc: "Established R&D center for next-generation packaging" }
-  ];
-
   const achievements = [
     "500+ satisfied clients across industries",
     "15+ years of packaging expertise",
@@ -155,56 +147,6 @@ const About = () => {
           </div>
         </section>
 
-        {/* Timeline */}
-        <section className="py-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16 animate-fade-in">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-primary mb-4">
-                Our Journey
-              </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Key milestones that have shaped our growth and success
-              </p>
-            </div>
-
-            <div className="relative">
-              {/* Timeline line */}
-              <div className="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-accent/20 hidden md:block"></div>
-              
-              <div className="space-y-12">
-                {milestones.map((milestone, index) => (
-                  <div key={index} className={`flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} animate-fade-in`} style={{animationDelay: `${index * 0.15}s`}}>
-                    <div className={`w-full md:w-1/2 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
-                      <Card className="card-gradient border-0 shadow-elegant">
-                        <CardContent className="p-6">
-                          <div className="flex items-center mb-4">
-                            <div className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center text-white font-bold mr-4">
-                              {milestone.year.slice(-2)}
-                            </div>
-                            <div>
-                              <div className="text-sm text-accent font-semibold">{milestone.year}</div>
-                              <h3 className="text-lg font-heading font-semibold text-primary">
-                                {milestone.title}
-                              </h3>
-                            </div>
-                          </div>
-                          <p className="text-muted-foreground">
-                            {milestone.desc}
-                          </p>
-                        </CardContent>
-                      </Card>
-                    </div>
-                    
-                    {/* Timeline dot */}
-                    <div className="hidden md:block w-4 h-4 bg-accent rounded-full border-4 border-white shadow-md"></div>
-                    
-                    <div className="w-full md:w-1/2"></div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* Achievements */}
         <section className="py-20 bg-primary text-white">

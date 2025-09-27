@@ -4,7 +4,7 @@ import heroImage from "@/assets/hero-packaging.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden max-lg:pt-10">
       {/* Background with overlay */}
       <div className="absolute inset-0">
         <img
@@ -20,7 +20,7 @@ const Hero = () => {
         <div className="animate-fade-in">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white mb-6 tracking-tight">
             Premium Packaging
-            <span className="block gradient-text">Solutions</span>
+            <span className="block">Solutions</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
@@ -39,7 +39,7 @@ const Hero = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="border-white/30 text-white hover:bg-white/10 font-semibold px-8 py-4 h-auto text-lg"
+              className="border-white/30 text-black hover:bg-white/10 font-semibold px-8 py-4 h-auto text-lg"
             >
               Get Quote
             </Button>
@@ -52,7 +52,7 @@ const Hero = () => {
               { icon: Truck, title: "Fast Delivery", desc: "On-time guaranteed" },
               { icon: Users, title: "Expert Team", desc: "15+ years experience" }
             ].map((item, index) => (
-              <div key={index} className="flex flex-col items-center text-white/90 animate-scale-in" style={{animationDelay: `${index * 0.2}s`}}>
+              <div key={index} className="flex flex-col items-center text-white/90">
                 <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mb-3">
                   <item.icon className="w-6 h-6" />
                 </div>

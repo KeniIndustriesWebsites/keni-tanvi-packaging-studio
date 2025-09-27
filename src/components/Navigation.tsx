@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useCallback, useMemo } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -6,14 +6,15 @@ import { Button } from "@/components/ui/button";
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const navItems = [
+  const navItems = useMemo(() => [
     { name: "Home", href: "/" },
+    { name: "Products", href: "/products" },
     { name: "Services", href: "/services" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
-  ];
+  ], []);
 
-  const toggleMenu = () => setIsOpen(!isOpen);
+  const toggleMenu = useCallback(() => setIsOpen(prev => !prev), []);
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border">
@@ -22,7 +23,7 @@ const Navigation = () => {
           {/* Logo */}
           <NavLink to="/" className="flex items-center space-x-2 group">
             <div className="w-8 h-8 bg-gradient-accent rounded-lg flex items-center justify-center group-hover:scale-105 transition-transform">
-              <Package className="w-5 h-5 text-white" />
+              <img src='tanvienterprise.png' alt="Tanvi Enterprises" className="w-full h-full object-cover" />
             </div>
             <span className="text-xl font-heading font-bold text-primary">
               Tanvi Enterprises
@@ -44,9 +45,6 @@ const Navigation = () => {
                 {item.name}
               </NavLink>
             ))}
-            <Button variant="default" size="sm" className="bg-gradient-accent">
-              Get Quote
-            </Button>
           </div>
 
           {/* Mobile menu button */}
@@ -80,11 +78,6 @@ const Navigation = () => {
                   {item.name}
                 </NavLink>
               ))}
-              <div className="px-4">
-                <Button variant="default" size="sm" className="w-full bg-gradient-accent">
-                  Get Quote
-                </Button>
-              </div>
             </div>
           </div>
         )}
