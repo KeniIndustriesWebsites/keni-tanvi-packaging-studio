@@ -1,3 +1,4 @@
+import Layout from "@/components/Layout";
 import Hero from "@/components/Hero";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -33,7 +34,8 @@ const Home = () => {
   ];
 
   return (
-    <div className="min-h-screen">
+    <Layout>
+      <div className="min-h-screen">
       <Hero />
       
       {/* Services Section */}
@@ -159,7 +161,8 @@ const Home = () => {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </Layout>
   );
 };
 

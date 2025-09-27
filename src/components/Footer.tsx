@@ -1,4 +1,5 @@
 import { Package, Mail, MapPin, Phone } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -40,24 +41,24 @@ const Footer = () => {
             <h3 className="font-heading font-semibold text-foreground mb-4">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <a href="/" className="text-muted-foreground hover:text-accent transition-colors">
+                <Link to="/" className="text-muted-foreground hover:text-accent transition-colors">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/services" className="text-muted-foreground hover:text-accent transition-colors">
+                <Link to="/services" className="text-muted-foreground hover:text-accent transition-colors">
                   Services
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/about" className="text-muted-foreground hover:text-accent transition-colors">
+                <Link to="/about" className="text-muted-foreground hover:text-accent transition-colors">
                   About
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/contact" className="text-muted-foreground hover:text-accent transition-colors">
+                <Link to="/contact" className="text-muted-foreground hover:text-accent transition-colors">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
