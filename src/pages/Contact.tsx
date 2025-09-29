@@ -28,7 +28,7 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Call Us",
-      content: "+91 XXX XXX XXXX",
+      content: "+91 7404582914",
       description: "Speak directly with our team"
     },
     {
@@ -88,7 +88,17 @@ const Contact = () => {
                       {info.title}
                     </h3>
                     <div className="text-lg font-medium text-accent mb-2">
-                      {info.content}
+                      {info.title === "Call Us" ? (
+                        <a href="tel:+917404582914" className="hover:text-accent-light transition-colors">
+                          {info.content}
+                        </a>
+                      ) : info.title === "Email Us" ? (
+                        <a href={`mailto:${info.content}`} className="hover:text-accent-light transition-colors">
+                          {info.content}
+                        </a>
+                      ) : (
+                        info.content
+                      )}
                     </div>
                     <p className="text-muted-foreground text-sm">
                       {info.description}
